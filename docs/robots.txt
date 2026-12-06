@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mustafa-ozkartal.github.io/faktly/sitemap.xml

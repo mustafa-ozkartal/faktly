@@ -1,0 +1,14 @@
+[
+ {"kind":"epc","name":"Atlas Design Studio","iban":"DE89 3704 0044 0532 0130 00","bic":"","amount":1250,"reference":"INV-0004"},
+ {"kind":"epc","name":"Müller & Söhne Gärtnerei GmbH","iban":"de89370400440532013000","bic":"COBADEFFXXX","amount":99.9,"reference":"Rechnung 2026/041"},
+ {"kind":"epc","name":"  Long name ","iban":"NL91ABNA0417164300","bic":"bad","amount":null,"reference":""},
+ {"kind":"epc","name":"X","iban":"DE89370400440532013001","bic":"","amount":5,"reference":""},
+ {"kind":"epc","name":"Y","iban":"FR1420041010050500013M02606","bic":"","amount":0.004,"reference":"a\nb"},
+ {"kind":"epc","name":"Z","iban":"AT611904300234573201","bic":"","amount":999999999.99,"reference":"Ref ✓ ünïcode"},
+ {"kind":"pix","key":"123e4567-e12b-12d1-a456-426655440000","name":"Fulano de Tal","city":"BRASILIA","amount":null,"reference":""},
+ {"kind":"pix","key":"atlas@example.com","name":"João Ação Comércio Ltda Muito Longo Nome","city":"São Paulo do Norte Grande","amount":1500.5,"reference":"INV-0004/26"},
+ {"kind":"pix","key":"+5511999998888","name":"Ana","city":"","amount":0.01,"reference":"ABCDEFGHIJKLMNOPQRSTUVWXYZ123"},
+ {"kind":"upi","id":"atlas@okaxis","name":"Atlas Design","amount":1500,"reference":"INV-0004"},
+ {"kind":"upi","id":"bad id","name":"","amount":null,"reference":""},
+ {"kind":"upi","id":"a.b-c_d@ybl","name":"","amount":null,"reference":"Note (1)!"}
+]
