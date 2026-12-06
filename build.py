@@ -29,6 +29,8 @@ PACKAGE = "com.faktly.invoice"
 PRIVACY_URL = "https://mustafa-ozkartal.github.io/faktly-legal/privacy.html"
 TERMS_URL = "https://mustafa-ozkartal.github.io/faktly-legal/terms.html"
 SUPPORT_EMAIL = "owneagle.games0@gmail.com"
+# Google Search Console ownership check for the site root (URL-prefix property).
+GOOGLE_SITE_VERIFICATION = "XGSWxKf8EBBAubbOSYES1wYPnSSFie6-kWuMuZQhp78"
 YEAR = 2026
 
 ALL_LANGS = ["en", "de", "es", "fr", "it", "nl", "pt", "tr"]
@@ -238,6 +240,7 @@ def head(lang, content, path, title, description, alternates, json_ld, image):
 <meta property="og:locale" content="{OG_LOCALE[lang]}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2f5bea">
+<meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">
 <link rel="icon" type="image/png" sizes="32x32" href="{up}img/favicon-32.png">
 <link rel="apple-touch-icon" href="{up}img/apple-touch-icon.png">
 <link rel="stylesheet" href="{up}assets/style.css">
